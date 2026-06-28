@@ -1,0 +1,25 @@
+{
+  "name": "starforge",
+  "version": "1.0.0",
+  "description": "StarForge — a project scaffolding and build CLI tool",
+  "main": "src/index.js",
+  "bin": {
+    "starforge": "./bin/starforge.js"
+  },
+  "scripts": {
+    "test": "powershell -ExecutionPolicy Bypass -File tests/run-tests.ps1",
+    "test:node": "node --experimental-vm-modules node_modules/.bin/jest --runInBand --forceExit",
+    "lint": "eslint src/**/*.js bin/**/*.js"
+  },
+  "keywords": ["cli", "scaffold", "build", "starforge"],
+  "license": "MIT",
+  "dependencies": {
+    "commander": "12.1.0",
+    "chalk": "4.1.2",
+    "prompts": "2.4.2",
+    "fs-extra": "11.2.0"
+  },
+  "devDependencies": {
+    "jest": "29.7.0"
+  }
+}
